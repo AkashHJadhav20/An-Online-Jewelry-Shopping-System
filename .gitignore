@@ -1,0 +1,19 @@
+# Java build & IDE files
+*.class
+*.jar
+*.war
+*.ear
+bin/
+out/
+build/
+dist/
+nbproject/private/
+.idea/
+.vscode/
+
+# Backups (VERY IMPORTANT)
+backup/
+
+# OS junk
+.DS_Store
+Thumbs.db
